@@ -1,7 +1,7 @@
 {
   "name": "Spacy",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "minAppVersion": "1.6.0",
   "author": "spacy.cloud",
-  "authorUrl": "https://spacy.cloud"
+  "authorUrl": "https://github.com/spacy-cloud"
 }
